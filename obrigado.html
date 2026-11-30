@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="pt-PT">
+    <link rel="icon" type="image/png" href="img/icon.png">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <title>Obrigado | CL Web Creative</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #101010;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 650px;
+            text-align: center;
+            padding: 60px 35px;
+        }
+
+        .logo {
+            width: 300px;
+            max-width: 80%;
+            margin-bottom: 55px;
+        }
+
+        .check {
+            width: 75px;
+            height: 75px;
+            border: 2px solid #f5c400;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            color: #f5c400;
+            font-size: 35px;
+        }
+
+        .subtitle {
+            color: #f5c400;
+            font-size: 12px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        h1 {
+            font-size: clamp(30px, 5vw, 46px);
+            line-height: 1.15;
+            margin-bottom: 22px;
+            font-weight: 600;
+        }
+
+        h1 span {
+            color: #f5c400;
+        }
+
+        .description {
+            color: #bdbdbd;
+            font-size: 16px;
+            line-height: 1.8;
+            max-width: 470px;
+            margin: 0 auto 35px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #f5c400;
+            color: #101010;
+            text-decoration: none;
+            padding: 15px 30px;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #ffffff;
+            transform: translateY(-3px);
+        }
+
+        .footer {
+            margin-top: 65px;
+            padding-top: 25px;
+            border-top: 1px solid #333333;
+        }
+
+        .brand {
+            font-size: 15px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 12px;
+        }
+
+        .tagline {
+            color: #999999;
+            font-size: 10px;
+            letter-spacing: 2px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 35px 10px;
+            }
+
+            .logo {
+                margin-bottom: 40px;
+            }
+
+            .description {
+                font-size: 14px;
+            }
+
+            .footer {
+                margin-top: 50px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <img
+            src="img/logo-cl.png"
+            alt="CL Web Creative"
+            class="logo"
+        >
+
+        <div class="check">✓</div>
+
+        <p class="subtitle">Envio concluído</p>
+
+        <h1>
+            Briefing enviado <span>com sucesso!</span>
+        </h1>
+
+        <p class="description">
+            Obrigada por escolher a CL Web Creative!
+            Recebemos as tuas respostas e vamos analisar
+            cuidadosamente cada detalhe para compreender
+            melhor o teu projeto.
+
+            Em breve entraremos em contacto.
+        </p>
+
+        <a href="index.html" class="button">
+            VOLTAR AO INÍCIO
+        </a>
+
+        <footer class="footer">
+            <p class="brand">CL WEB CREATIVE</p>
+
+            <p class="tagline">
+                DESIGNER · ESTRATÉGIA · PROGRAMAÇÃO
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

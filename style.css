@@ -1,0 +1,339 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    color: #171717;
+    padding: 50px 20px;
+}
+
+/* CONTAINER CENTRALIZADO */
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* LOGO */
+
+.header {
+    background: #111;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px 12px 0 0;
+}
+
+.logo {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* INTRODUÇÃO */
+
+.intro {
+    background: #fff;
+    padding: 35px;
+    border-top: 4px solid #facc15;
+    margin-bottom: 20px;
+    border-radius: 0 0 10px 10px;
+}
+
+.tag {
+    color: #a17a00;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.intro h1 {
+    font-size: 30px;
+    margin: 15px 0 5px;
+}
+
+.intro h1 span {
+    color: #d5a900;
+}
+
+.intro h2 {
+    font-size: 17px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.intro small {
+    color: #777;
+}
+
+/* SECÇÃO DO FORMULÁRIO */
+
+.form-section {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.section-title span {
+    background: #171717;
+    color: #facc15;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.section-title h3 {
+    font-size: 19px;
+}
+
+/* CAMPOS */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field.full {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background: #fff;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #e4bd20;
+    border-color: #e4bd20;
+}
+
+/* BOTÃO */
+
+.btn-submit {
+    width: 100%;
+    padding: 16px;
+    background: #171717;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-submit:hover {
+    background: #d5a900;
+    color: #111;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 30px 10px;
+    line-height: 1.8;
+}
+
+footer p {
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+footer small {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .intro {
+        padding: 25px 20px;
+    }
+
+    .intro h1 {
+        font-size: 24px;
+    }
+
+    .form-section {
+        padding: 22px 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .field.full {
+        grid-column: auto;
+    }
+
+    .section-title h3 {
+        font-size: 16px;
+    }
+
+}
+
+
+/* DESCRIÇÃO DOS CAMPOS */
+
+.field-description {
+    font-size: 13px;
+    color: #777;
+    margin-top: -3px;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* SELECTS */
+
+select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #d5d5d5;
+    border-radius: 6px;
+    background-color: #fff;
+    color: #333;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+select:hover {
+    border-color: #d5aa00;
+}
+
+select:focus {
+    outline: none;
+    border-color: #d5aa00;
+    box-shadow: 0 0 0 3px rgba(250, 204, 21, .12);
+}
+
+/* GRUPO DE CHECKBOX */
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 15px;
+    border: 1px solid #e2e2e2;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 14px;
+    font-weight: normal;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.checkbox-group label:hover {
+    border-color: #d5aa00;
+    background: #fffdf5;
+}
+
+/* CHECKBOX */
+
+.checkbox-group input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #d5aa00;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* TEXTAREA */
+
+textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 14px;
+    border: 1px solid #d5d5d5;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    resize: vertical;
+    transition: .3s;
+}
+
+textarea::placeholder {
+    color: #aaa;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #d5aa00;
+    box-shadow: 0 0 0 3px rgba(250, 204, 21, .12);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .checkbox-group {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .checkbox-group label {
+        padding: 12px;
+    }
+
+    textarea {
+        min-height: 110px;
+    }
+
+}
+

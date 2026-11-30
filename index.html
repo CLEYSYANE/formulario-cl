@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Briefing | CL Web Creative</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- LOGO DA CL WEB CREATIVE -->
+        <header class="header">
+            <img src="img/logo-cl.png" alt="CL Web Creative - Designer, Estratégia e Programação" class="logo">
+        </header>
+
+        <!-- APRESENTAÇÃO -->
+        <section class="intro">
+            <span class="tag">CL WEB CREATIVE</span>
+
+            <h1>Formulário de <span>Briefing</span></h1>
+
+            <h2>Desenvolvimento de Websites</h2>
+
+            <p>
+                Queremos conhecer o seu negócio e compreender
+                as suas necessidades para desenvolver um website
+                personalizado e alinhado com os seus objetivos.
+            </p>
+
+            <small>Tempo estimado de preenchimento: 5 a 8 minutos.</small>
+        </section>
+
+        <!-- FORMULÁRIO -->
+        <form action="https://formspree.io/f/xzerovvq" method="POST">
+            <input
+                type="hidden"
+                name="_next"
+                value="https://teudominio.pt/obrigado.html"
+            >
+
+            <section class="form-section">
+
+                <div class="section-title">
+                    <span>↓</span>
+                    <h3>Recolha de dados e informações</h3>
+                </div>
+
+                <div class="form-grid">
+
+                    <div class="field">
+                        <label for="nome">Nome completo *</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">E-mail *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="telefone">WhatsApp / Telefone *</label>
+                        <input type="tel" id="telefone" name="telefone" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="empresa">Empresa / Marca *</label>
+                        <input type="text" id="empresa" name="empresa" required>
+                    </div>
+
+                    <div class="field full">
+                        <label for="segmento">Segmento de atuação *</label>
+                        <select id="segmento" name="segmento" required>
+                            <option value="">Selecione uma opção</option>
+                            <option>Beleza e estética</option>
+                            <option>Saúde e bem-estar</option>
+                            <option>Comércio e lojas</option>
+                            <option>Serviços profissionais</option>
+                            <option>Alimentação e restauração</option>
+                            <option>Educação</option>
+                            <option>Tecnologia</option>
+                            <option>Outro</option>
+                        </select>
+                    </div>
+
+                    <div class="field full">
+                        <label for="redes">Links de contato</label>
+                        <input type="text" id="redes" name="redes">
+
+                    </div>
+
+                    <div class="field full">
+                        <label for="sobre">Conte um pouco sobre a sua empresa *</label>
+                        <textarea id="sobre" name="sobre_empresa" rows="5"
+                            placeholder="Descreva a sua empresa, os serviços oferecidos e os seus diferenciais..."
+                            required>
+                        </textarea>
+                    </div>
+                    <div class="field full">
+                        <label for="cores">Quais cores prefere para o seu website?</label>
+
+                        <select id="cores" name="preferencia_cores" required>
+                            <option value="">Selecione uma paleta</option>
+                            <option>Elegância Nude</option>
+                            <option>Minimalista</option>
+                            <option>Azul Corporativo</option>
+                            <option>Verde Natural</option>
+                            <option>Rosa Sofisticado</option>
+                            <option>Luxo Dourado</option>
+                            <option>Moderno e Vibrante</option>
+                            <option>Vermelho Elegante</option>
+                            <option>Azul Petróleo</option>
+                            <option>Roxo Premium</option>
+                            <option>Cinza e Amarelo</option>
+                            <option>Terracota Moderna</option>
+                            <option>Quero orientação profissional</option>
+                        </select>
+                    </div>
+
+                    <div class="field full">
+                        <label for="fontes">Qual combinação tipográfica prefere?</label>
+
+                        <select id="fontes" name="preferencia_fontes" required>
+                            <option value="">Selecione uma combinação</option>
+                            <option>Elegante Clássica</option>
+                            <option>Moderna e Versátil</option>
+                            <option>Minimalista</option>
+                            <option>Sofisticada</option>
+                            <option>Criativa e Moderna</option>
+                            <option>Profissional</option>
+                            <option>Moderna Premium</option>
+                            <option>Humanizada</option>
+                            <option>Autoridade e Estilo</option>
+                            <option>Editorial</option>
+                            <option>Moderna e Geométrica</option>
+                            <option>Elegante Contemporânea</option>
+                            <option>Quero orientação profissional</option>
+                        </select>
+                    </div>
+
+                    <div class="field full">
+                        <label>Quais páginas pretende incluir no website?</label>
+                        <p class="field-description">Pode selecionar várias opções.</p>
+
+                        <div class="checkbox-group">
+
+                            <label><input type="checkbox" name="paginas[]" value="Página inicial"> Página
+                                inicial</label>
+
+                            <label><input type="checkbox" name="paginas[]" value="Sobre nós"> Sobre nós</label>
+
+                            <label><input type="checkbox" name="paginas[]" value="Serviços"> Serviços</label>
+
+                            <label><input type="checkbox" name="paginas[]" value="Produtos"> Produtos</label>
+
+                            <label><input type="checkbox" name="paginas[]" value="Portfólio"> Portfólio</label>
+
+                            <label><input type="checkbox" name="paginas[]" value="Galeria"> Galeria</label>
+
+                            <label><input type="checkbox" name="paginas[]" value="Testemunhos"> Testemunhos</label>
+
+                            <label><input type="checkbox" name="paginas[]" value="Blog"> Blog</label>
+
+                            <label><input type="checkbox" name="paginas[]" value="Contactos"> Contactos</label>
+
+                            <label><input type="checkbox" name="paginas[]" value="Outras"> Outras páginas</label>
+
+                        </div>
+                    </div>
+                    <div class="field full">
+                        <label for="informacoes">
+                            Existe alguma informação adicional que gostaria de partilhar?
+                        </label>
+
+                        <textarea id="informacoes" name="informacoes_adicionais" rows="5"
+                            placeholder="Partilhe outras ideias, necessidades ou expectativas para o seu website...">
+    </textarea>
+                    </div>
+
+                </div>
+            </section>
+
+            <button type="submit" class="btn-submit">
+                Enviar briefing
+            </button>
+
+        </form>
+
+        <footer>
+            <p>CL WEB CREATIVE</p>
+            <small>DESIGNER · ESTRATÉGIA · PROGRAMAÇÃO</small>
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
